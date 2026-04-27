@@ -1,0 +1,6 @@
+.DS_Store
+.alfred-server*.log
+.alfred-server.pid
+.claude/
+index-overwritten-recovery-*.html
+com.brianveitch.alfred.local.plist

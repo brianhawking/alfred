@@ -1,0 +1,39 @@
+{
+  "project": {
+    "name": "Hackathon Sprint 7",
+    "team": "Rewards Engineering",
+    "current_focus": "Rewards QA stability and release readiness"
+  },
+  "tickets": [
+    {
+      "key": "ENG-1842",
+      "title": "Rewards account selector fails in QA",
+      "status": "In Progress",
+      "assignee": "Brian",
+      "priority": "High",
+      "summary": "The account selector bottom sheet renders inconsistently across legacy and new QA flows.",
+      "next_step": "Confirm selected account state is shared consistently between legacy and native entry points."
+    },
+    {
+      "key": "ENG-1911",
+      "title": "Add New Relic alert triage summary",
+      "status": "Review",
+      "assignee": "Brian",
+      "priority": "Medium",
+      "summary": "Generate a concise incident summary from PagerDuty and New Relic data.",
+      "next_step": "Review the report template and remove noisy sections before the demo."
+    }
+  ],
+  "pull_requests": [
+    {
+      "title": "Tighten QA alert routing",
+      "author": "Michelle",
+      "age_hours": 31
+    },
+    {
+      "title": "Refactor ticket summary prompt",
+      "author": "Henry",
+      "age_hours": 6
+    }
+  ]
+}

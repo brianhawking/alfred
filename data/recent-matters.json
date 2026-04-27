@@ -1,0 +1,22 @@
+[
+  {
+    "id": "current-tasks",
+    "title": "Current tasks",
+    "time": "9:41 AM"
+  },
+  {
+    "id": "rewards-qa",
+    "title": "Rewards QA issue",
+    "time": "9:17 AM"
+  },
+  {
+    "id": "open-prs",
+    "title": "Open PRs",
+    "time": "8:52 AM"
+  },
+  {
+    "id": "daily-summary",
+    "title": "Daily summary",
+    "time": "8:30 AM"
+  }
+]

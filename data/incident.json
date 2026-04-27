@@ -1,0 +1,9 @@
+{
+  "service": "Rewards QA",
+  "status": "degraded",
+  "endpoint": "/rewards-mobile/v2/accounts",
+  "last_status": 503,
+  "minutes_down": 23,
+  "impact": "QA account-selection flow is unreliable while endpoint errors persist.",
+  "recommended_owner": "Rewards API owners"
+}
